@@ -11,77 +11,90 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background: #f0f0f0;
+  background: #d9d5d5;
 }
 .container {
   display: flex;
-  width: 700px;
+  width: 1000px;
   height: 500px;
-  border-radius: 20%;
+  border-radius: 20px;
   overflow: hidden;
-  box-shadow: -40px 20px 20px rgba(5, 5, 5, 0.781);
+  box-shadow: 20px 15px 20px rgba(5, 5, 5, 0.781);
+  margin-left: -300px;
 }
 
 .signin {
   flex: 1;
-  background: rgb(175, 192, 82);
+  background: beige;
   padding: 60px;
 }
 
 .signin h2 {
   margin-bottom: 30px;
+  text-align: center;
 }
-
+.social{
+  text-align: center;
+}
 .social a {
   display: inline-block;
   margin: 0 5px;
-  background: #eee;
-  padding: 10px;
+  background: beige;
+  padding: 15px;
   border-radius: 50%;
   text-decoration: none;
+  color: black;
+  border: 1px solid rgb(184, 154, 154);
 }
 
 form {
   margin-top: 20px;
   display: flex;
-  flex-direction: column;
+  flex-direction: column; 
 }
+
 
 form input {
   margin: 10px 0;
   padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
+  border: 1px solid #e1c7c7;
+  border-radius: 10px;
+}
+input:focus{
+  outline: none;
+  border: 3px solid #19c4c4;
+}
+.but{
+   display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
-form button {
-  padding: 10px;
+button {
+  padding: 10px 30px;
   border: none;
-  background: teal;
+  background: #19c4c4;
   color: white;
-  border-radius: 5px;
+  border-radius: 25px;
   cursor: pointer;
 }
 
-form button:hover {
+ button:hover {
   background: darkcyan;
 }
 
 .forgot {
-  font-size: 12px;
+  font-size: 15px;
   margin-bottom: 10px;
   text-decoration: none;
-  color: #e43434;
+  color: #040303;
+  text-align: center;
 }
-/* input:focus{
-  color: red;
-  background-color: orange;
-} */
 
-/* Sign Up section */
 .signup {
   flex: 1;
-  background: teal;
+  background: rgb(25, 189, 170);
   color: white;
   padding: 40px;
   display: flex;
@@ -92,11 +105,11 @@ form button:hover {
 
 .signup button {
   margin-top: 20px;
-  padding: 10px 20px;
+  padding: 10px 30px;
   border: 1px solid white;
   background: transparent;
   color: white;
-  border-radius: 5px;
+  border-radius: 25px;
   cursor: pointer;
 }
 
